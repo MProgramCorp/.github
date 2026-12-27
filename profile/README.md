@@ -2,14 +2,18 @@
   <h1>MProgram Corp.</h1>
   <p><b>Engenharia de Software, Automação & Ferramentas Nativas</b></p>
   <p>
-    <a href="https://mprogram.com.br/" target="_blank">
-      <img src="https://img.shields.io/badge/Website-mprogram.com.br-0055DA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-    </a>
-    <a href="mailto:contato@mprogram.com.br">
-      <img src="https://img.shields.io/badge/Contato-contato%40mprogram.com.br-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
+    <a href="https://mprogram.com.br/" target="_blank"><b>🌐 mprogram.com.br</b></a>
+    &nbsp;•&nbsp;
+    <a href="mailto:contato@mprogram.com.br"><b>✉️ contato@mprogram.com.br</b></a>
+    &nbsp;•&nbsp;
+    <a href="https://github.com/MProgramCorp?tab=repositories"><b>📦 7 Utilitários Estáveis</b></a>
+  </p>
+  <p>
+    <sub>🇧🇷 Brasil • Sistemas sob medida, integrações e utilitários portáteis para Windows 10/11</sub>
   </p>
 </div>
+
+---
 
 ### O que construímos
 
@@ -17,30 +21,58 @@ Desenvolvemos sistemas sob medida, pipelines de integração e software nativo d
 
 - **Back-end & Sistemas Distribuídos:** APIs REST, processamento assíncrono orientado a eventos, mensageria e modelagem relacional.
 - **Integrações & Automação:** Conectores entre ERPs/CRMs, webhooks, pipelines RPA e agentes de IA integrados a fluxos operacionais.
-- **Software Nativo & Utilitários:** Aplicações desktop de baixo consumo de recursos em C++ moderno e APIs do sistema operacional.
+- **Software Nativo & Utilitários:** Aplicações desktop portáteis, de baixo consumo de recursos.
 
 ---
 
-### Repositórios & Ferramentas Públicas
+### Suíte de Ferramentas Públicas (Windows 10/11)
 
-| Projeto | Stack | Descrição |
-| :--- | :--- | :--- |
-| **[SysLink](https://github.com/MProgramCorp/SysLink)** | `C++20` • `DirectX 11` • `Win32 API` | Utilitário nativo para migração atômica de diretórios, criação de junções/links simbólicos e auditoria de Reparse Points NTFS. |
-| **[GernComp](https://github.com/MProgramCorp/GernComp)** | `C++20` • `Win32 API` | Ferramenta desktop de alta performance para gerenciamento e otimização de recursos do sistema. |
+Todos os utilitários públicos abaixo são estáveis, portáteis e distribuídos via **GitHub Releases**, com foco em performance nativa e baixo consumo de recursos.
+
+#### Otimização, Sistema & Performance
+
+| Projeto | Release | Foco Principal |
+| :--- | :---: | :--- |
+| **[GernComp](https://github.com/MProgramCorp/GernComp)** | [`v3.3.0`](https://github.com/MProgramCorp/GernComp/releases/latest) | Limpeza de sistema, otimização de disco, desinstalador/debloat, diagnósticos de rede e privacidade. |
+| **[ProcessLock](https://github.com/MProgramCorp/ProcessLock)** | [`v1.1.0`](https://github.com/MProgramCorp/ProcessLock/releases/latest) | Estabilização de frametime, afinidade de CPU por perfil, limpeza de Standby List e proteção de áudio (WASAPI). |
+| **[GernStartup](https://github.com/MProgramCorp/GernStartup)** | [`v1.1.0`](https://github.com/MProgramCorp/GernStartup/releases/latest) | Análise de desempenho do boot, gargalos de inicialização e gerenciamento com Atraso Inteligente (*Smart Delay*). |
+| **[SysLink](https://github.com/MProgramCorp/SysLink)** | [`v1.1.0`](https://github.com/MProgramCorp/SysLink/releases/latest) | Migração atômica de diretórios e gerenciamento de vínculos NTFS (Junctions e Symlinks). |
+
+#### Auditoria, Segurança & Hardware
+
+| Projeto | Release | Foco Principal |
+| :--- | :---: | :--- |
+| **[AuditSys](https://github.com/MProgramCorp/AuditSys)** | [`v1.1.0`](https://github.com/MProgramCorp/AuditSys/releases/latest) | Auditoria de segurança, tráfego de rede, firewall, persistência e integridade do sistema. |
+| **[AuditDisk](https://github.com/MProgramCorp/AuditDisk)** | [`v1.1.0`](https://github.com/MProgramCorp/AuditDisk/releases/latest) | Monitoramento de saúde SSD/HDD (S.M.A.R.T.), temperatura, desgaste (TBW), I/O por processo e histórico. |
+| **[HubTrack](https://github.com/MProgramCorp/HubTrack)** | [`v1.1.0`](https://github.com/MProgramCorp/HubTrack/releases/latest) | Diagnóstico, gestão e segurança de portas USB, dispositivos seriais e discos. |
 
 ---
 
 ### Stack & Ecossistema
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++20" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</p>
+| Camada | Tecnologias |
+| :--- | :--- |
+| **Back-end & APIs** | `TypeScript` · `Java` · `Spring Boot` · `NestJS` · `Python` |
+| **Software Nativo** | `C++20` · `DirectX 11` · `ImGui` · `Win32 API` |
+| **Dados, Infra & Automação** | `PostgreSQL` · `Docker` · `n8n` · `Linux` |
+
+---
+
+### Suporte & Contato
+
+- **Downloads:** Acesse a aba **Releases** no repositório de cada ferramenta.
+- **Bugs & Sugestões:** Abra uma *Issue* diretamente no repositório do projeto afetado.
+- **Projetos sob medida & Comercial:** [contato@mprogram.com.br](mailto:contato@mprogram.com.br) • [mprogram.com.br](https://mprogram.com.br/)
+
+---
+
+### English Summary
+
+**MProgram Corp.** is a software engineering team focused on custom back-end systems, operational automation, and high-performance native desktop tools for Windows 10/11 (built with `C++20`, `DirectX 11`, `ImGui`, and `Win32 API`).
+
+Our **7 stable portable utilities** are available via **GitHub Releases**:
+
+- **Optimization & System:** [GernComp](https://github.com/MProgramCorp/GernComp) (`v3.3.0` — system cleanup, debloat & diagnostics), [ProcessLock](https://github.com/MProgramCorp/ProcessLock) (`v1.1.0` — frametime stability, CPU affinity & RAM optimizer), [GernStartup](https://github.com/MProgramCorp/GernStartup) (`v1.1.0` — boot analysis & Smart Delay manager), and [SysLink](https://github.com/MProgramCorp/SysLink) (`v1.1.0` — atomic folder migration & NTFS Junction/Symlink manager).
+- **Security, Auditing & Hardware:** [AuditSys](https://github.com/MProgramCorp/AuditSys) (`v1.1.0` — security, network, firewall & integrity auditing), [AuditDisk](https://github.com/MProgramCorp/AuditDisk) (`v1.1.0` — SSD/HDD S.M.A.R.T., TBW & per-process I/O monitor), and [HubTrack](https://github.com/MProgramCorp/HubTrack) (`v1.1.0` — USB port, serial & disk diagnostics).
+
+Business inquiries: [contato@mprogram.com.br](mailto:contato@mprogram.com.br) • [mprogram.com.br](https://mprogram.com.br/)
